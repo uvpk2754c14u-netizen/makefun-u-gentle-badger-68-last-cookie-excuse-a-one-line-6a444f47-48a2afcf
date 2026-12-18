@@ -1,0 +1,1 @@
+cd C:\Users\kz998\Desktop\MakeFun4B\work\u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47\bot && python -m unittest test_main -v
